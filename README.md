@@ -2,7 +2,7 @@
 
 **안녕하세요, 기획하고 개발하는 기발자 장동현입니다.**
 
-- 🎯 관심 분야: 서비스 기획, 웹/앱 개발, UX, 풀스택 개발, 프로덕트 엔지니어링, AI Builder
+- 🎯 관심 분야: 서비스 기획, 웹/앱 개발, UX, 풀스택 개발, Product Engine, AI Builder
 - 🚀 목표: 사용자의 불편함을 발견하고 문제 정의부터 인터뷰, 요구사항 분석, 아키텍처 설계, 개발, 운영까지 연결해 실질적인 해결책을 만드는 것
 
 ---
@@ -16,29 +16,20 @@
 ### 💼 Experience
 
 #### 💡 헬로디지털 | ICT 전략팀
-**기획 (PL) → Project Manager (PM)**  
+**기획 PL (Project Leader) → PM (Project Manager)**  
 📅 2026.08.07 ~ 재직 중
 
-**기업 대표 홈페이지 구축 | Project Manager**
+**기업 대표 홈페이지 구축** · PM
 
-- 기존 기획서 50쪽을 검토해 상충하는 요구사항 20건 재정의 및 변경 기준 수립
-- 개발팀의 사전 기술 검증(PoC)을 기반으로 구현 가능성 검토 및 고객사 요구사항 조율
-- CRM 객체 3개 설계 및 속성 40여 개 정의와 데이터 마이그레이션 수행
-- WBS와 ClickUp 기반 프로젝트 일정 및 진행 상태 관리
+- 기획서 50쪽에서 서로 충돌하는 요구사항 20건을 재정의하고 변경 기준을 Figma에 기록
+- 구현이 불확실한 기능은 개발팀에 사전 검증을 요청하고 결과를 바탕으로 고객사와 적용 범위 조율
+- CRM 객체 3개를 설계하고 속성 40여 개를 정의한 뒤 제품 데이터 형식을 대조해 이관
 
-**B2B 영업관리 시스템 구축 | Service Planner & Project Manager**
+**B2B 영업관리 시스템 구축** · 서비스 기획 및 PM
 
-- CRM 연동 구조를 고려한 잠재 고객 등록부터 승인 및 영업 기회 전환까지의 업무 흐름 설계
-- 사용자 역할과 업무 단계에 따른 접근 권한 및 기능별 동작 기준 정의
-- 사용자 흐름에서 입력 중 이탈·저장 실패·로그인 만료 등 예외 상황 식별 및 처리 기준 설계
-- 핵심 화면 12개의 동작 명세와 서버 권한 및 API 응답 검증 기준을 개발 인계표에 정리
-
-- 🏢 한국장애인고용공단 전북지사 취업지원부 - 사무행정 (인턴)
-  - 기간: 2024.02.19 ~ 2024.05.18
-  - 주요 업무:
-    - 장애인 취업 교육 과정 운영 지원
-    - 취업 교육 대상자 모집 및 홍보 활동
-    - 행정 및 교육 서류 관리
+- 잠재 고객을 등록하고 승인 후 CRM에서 영업 기회로 전환하는 화면 흐름 설계
+- 사용자 역할과 승인 단계에 따라 기능을 숨기거나 비활성화하는 기준 정의
+- 핵심 화면 12개의 오류·로딩 상태를 명세하고 구현 후 확인할 서버 권한과 API 응답 기준을 개발팀에 전달
 
 ---
 
@@ -90,10 +81,14 @@
 
 ### 🧰 Tech Stack
 
-- Backend: Java, Spring Boot
-- Frontend: JavaScript, React
-- Database: MySQL, PostgreSQL
-- Tools: Git, GitHub, Figma, Confluence
+| 분야 | 기술 및 도구 |
+| --- | --- |
+| Backend | Java · Spring Boot · Spring Security · JPA |
+| Frontend | JavaScript · TypeScript · React · Next.js |
+| Database | PostgreSQL · MySQL · Redis |
+| Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
+| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
+| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
 
 ---
 
