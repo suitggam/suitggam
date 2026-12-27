@@ -2,7 +2,7 @@
 
 **안녕하세요, 기획하고 개발하는 기발자 장동현입니다.**
 
-- 🎯 관심 분야: 서비스 기획, 웹/앱 개발, UX, 풀스택 개발, Product Engine, AI Builder
+- 🎯 관심 분야: 서비스 기획, 웹/앱 기획·개발, UX 디자인, 풀스택 개발, Product Engineering, AI Builder
 - 🚀 목표: 사용자의 불편함을 발견하고 문제 정의부터 인터뷰, 요구사항 분석, 아키텍처 설계, 개발, 운영까지 연결해 실질적인 해결책을 만드는 것
 
 ---
@@ -47,8 +47,20 @@
 
 - __정보처리기사__ (2026.09.11)
 - __ADsP__ (2026.06.05)
-- __OPIc - IL__ (2026.03.07)
 - __SQLD__ (2025.04.04)
+
+---
+
+### 🧰 Tech Stack
+
+| 분야 | 기술 및 도구 |
+| --- | --- |
+| Backend | Java · Spring Boot · Spring Security · JPA |
+| Frontend | JavaScript · TypeScript · React · Next.js |
+| Database | PostgreSQL · MySQL · Redis |
+| Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
+| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
+| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
 
 ---
 
@@ -76,19 +88,6 @@
 - 전주대학교 대학일자리센터 서포터즈 4기 - 부기장 (2019.03.30 ~ 2019.12.11)
 - 삼성증권 청소년 경제교실 YAHO 10기 - 기획팀장 (2019.02.13 ~ 2019.11.22)
 - KT&G 상상 마케팅 스쿨 10기 (2016.04.27 ~ 2016.06.01)
-
----
-
-### 🧰 Tech Stack
-
-| 분야 | 기술 및 도구 |
-| --- | --- |
-| Backend | Java · Spring Boot · Spring Security · JPA |
-| Frontend | JavaScript · TypeScript · React · Next.js |
-| Database | PostgreSQL · MySQL · Redis |
-| Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
-| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
-| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
 
 ---
 
