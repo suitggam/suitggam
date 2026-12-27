@@ -84,11 +84,12 @@
 
 ---
 
-### 🧰 Tech Stack
+### 🧰 Tech Stack & Tools
 
 | 분야 | 기술 및 도구 |
 | --- | --- |
-| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
+| Planning & Collaboration | Figma · Jira · Confluence · Notion · ClickUp |
+| Product Analytics & CRM | Amplitude · HubSpot |
 | Backend | Java · Spring Boot · Spring Security · JPA |
 | Frontend | JavaScript · TypeScript · React · Next.js |
 | Database | PostgreSQL · MySQL · Redis |
