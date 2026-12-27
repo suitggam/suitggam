@@ -3,8 +3,8 @@
 **안녕하세요, 기획하고 개발하는 기발자 장동현입니다.**
 
 - 💼 현재 직무: 서비스 기획 · Project Manager
-- 🎯 관심 분야: 서비스 기획, 웹/앱 기획·개발, UX 디자인, 풀스택 개발, Product Engineering, AI Builder
-- 🚀 목표: 사용자의 불편함을 발견하고 문제 정의부터 인터뷰, 요구사항 분석, 아키텍처 설계, 개발, 운영까지 연결해 실질적인 해결책을 만드는 것
+- 🎯 관심 분야: UX 디자인, 풀스택 개발, Product Engineering, AI Builder
+- 🚀 목표: 사용자의 불편함을 발견하고 문제 정의부터 기획·개발·운영까지 연결해 실질적인 해결책을 만드는 것
 
 ---
 
@@ -17,6 +17,7 @@
 **기업 대표 홈페이지 구축** · 서비스 기획 및 PM
 
 - 기존 화면 40개를 검토해 상충하는 요구사항 20건을 재정의하고 변경 기준을 Figma에 기록
+- 고객사 회의를 전담해 자사 참석 인원을 4명에서 1명으로 줄이고 기획·디자인 작업 시간 확보
 - 구현이 불확실한 기능은 개발팀에 사전 검증을 요청하고 결과를 바탕으로 고객사와 적용 범위 조율
 - CRM 객체 3개를 설계하고 속성 40여 개를 정의한 뒤 제품 데이터 형식을 대조해 이관
 
@@ -35,7 +36,7 @@
 **서비스 기획 · 백엔드 총괄 · 풀스택 개발** · 3인 팀 | 2026.03.01 ~ 2026.08.06
 
 - 국내 전시 서비스 약 40개를 비교하고 관람객과 작가를 인터뷰해 지역별 전시 탐색과 작품 등록을 MVP에 포함
-- Next.js와 Spring Boot로 회원 인증과 작품 관리 화면 및 API 구현
+- Next.js·Spring Boot로 회원 인증·작품 관리 화면과 API를 구현하고 JUnit·Testcontainers로 주요 API의 DB 연동 검증
 - 팀과 함께 MVP를 배포한 뒤 사용자 피드백을 영향도와 긴급도에 따라 P0~P2로 분류해 개선 순서 조정
 
 #### 🧠 [알고리즘 학습 그룹 운영 및 문제집 갱신 자동화](https://github.com/suitggam/algoriming)
@@ -44,7 +45,7 @@
 
 - 설문과 이용 기록을 분석해 알고리즘 유형별로 기초·심화 과정 구성
 - 개편 전 100명 초반이던 그룹 회원 수가 개편 후 **6개월 만에 1000명**에 도달
-- Python으로 문제집 제목·설명·문제 번호 입력을 자동화해 회당 갱신 시간을 **4시간에서 20분으로 단축**
+- 문제집 제목·설명·문제 번호 입력을 자동화해 회당 갱신 시간을 **4시간에서 20분으로 단축**
 
 #### 🤖 [AI 기반 실시간 면접 연습 플랫폼](https://github.com/suitggam/kkori)
 
@@ -73,7 +74,8 @@
 | Frontend | JavaScript · TypeScript · React · Next.js |
 | Database | PostgreSQL · MySQL · Redis |
 | Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
-| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
+| AI & Productivity | Codex CLI · Antigravity · MCP |
+| Development Tools | Git · GitHub · Docker |
 
 ---
 
