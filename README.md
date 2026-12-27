@@ -2,14 +2,9 @@
 
 **안녕하세요, 기획하고 개발하는 기발자 장동현입니다.**
 
+- 💼 현재 직무: 서비스 기획 · Project Manager
 - 🎯 관심 분야: 서비스 기획, 웹/앱 기획·개발, UX 디자인, 풀스택 개발, Product Engineering, AI Builder
 - 🚀 목표: 사용자의 불편함을 발견하고 문제 정의부터 인터뷰, 요구사항 분석, 아키텍처 설계, 개발, 운영까지 연결해 실질적인 해결책을 만드는 것
-
----
-
-### 👤 Profile
-
-- 전주대학교 경영학과/컴퓨터공학과 복수전공 졸업 (2016.02 ~ 2025.02)
 
 ---
 
@@ -43,31 +38,32 @@
 
 ---
 
+### 🧰 Tech Stack
+
+| 분야 | 기술 및 도구 |
+| --- | --- |
+| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
+| Backend | Java · Spring Boot · Spring Security · JPA |
+| Frontend | JavaScript · TypeScript · React · Next.js |
+| Database | PostgreSQL · MySQL · Redis |
+| Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
+| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
+
+---
+
+### 🎓 Education & Training
+
+- 전주대학교 경영학과/컴퓨터공학과 복수전공 졸업 (2016.02 ~ 2025.02)
+- 삼성 청년 SW·AI 아카데미 13기 (2025.01.07 ~ 2025.12.31)
+- 빅데이터 기반 지능형 서비스 개발자 양성 과정 (2024.06.04 ~ 2024.11.28)
+
+---
+
 ### 🏅 Certifications
 
 - __정보처리기사__ (2026.09.11)
 - __ADsP__ (2026.06.05)
 - __SQLD__ (2025.04.04)
-
----
-
-### 🧰 Tech Stack
-
-| 분야 | 기술 및 도구 |
-| --- | --- |
-| Backend | Java · Spring Boot · Spring Security · JPA |
-| Frontend | JavaScript · TypeScript · React · Next.js |
-| Database | PostgreSQL · MySQL · Redis |
-| Automation & Testing | Python · pandas · Playwright · JUnit · Testcontainers |
-| Planning & PM | Figma · Jira · Confluence · ClickUp · HubSpot |
-| Development Tools | Git · GitHub · Docker · Codex CLI · Antigravity · MCP |
-
----
-
-### 🎓 Education
-
-- 삼성 청년 SW·AI 아카데미 13기 (2025.01.07 ~ 2025.12.31)
-- 빅데이터 기반 지능형 서비스 개발자 양성 과정 (2024.06.04 ~ 2024.11.28)
 
 ---
 
